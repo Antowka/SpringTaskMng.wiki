@@ -1,3 +1,3 @@
-Welcome to the Finance Manager wiki!
+Welcome to the Task Manager wiki!
 
 
