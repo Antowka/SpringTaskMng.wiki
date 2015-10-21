@@ -1,3 +1,3 @@
-Welcome to the SpringTaskMng wiki!
+Welcome to the Finance Manager wiki!
 
 
